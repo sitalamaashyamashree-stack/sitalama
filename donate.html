@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Donate Now | Shyamashree Shitala Maa Charitable Trust</title>
+  <meta name="description" content="Support Shyamashree Shitala Maa Charitable Trust. Contribute towards free meals, healthcare, eye camps, education, and women empowerment in West Bengal.">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-149NCZ03L5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-149NCZ03L5');
+  </script>
+
+  <style>
+    :root {
+      --forest-dark: #133b26;
+      --forest-mid: #1d5236;
+      --forest-light: #2b734d;
+      --emerald-soft: #eaf3ed;
+      --cream-bg: #fbf9f3;
+      --cream-card: #f3efe4;
+      --gold-accent: #eab308;
+      --gold-hover: #ca8a04;
+      --text-dark: #1a2e22;
+      --text-muted: #4b5e53;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top right, #f2f7f4 0%, var(--cream-bg) 55%, #f4eee0 100%);
+      color: var(--text-dark);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3.serif-heading {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    @keyframes riseFade {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulseHeart {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.14); }
+    }
+
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.55); }
+      70% { box-shadow: 0 0 0 12px rgba(234, 179, 8, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0); }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+
+    .top-bar {
+      background: linear-gradient(90deg, var(--forest-dark), #194d32, var(--forest-dark));
+      color: #e2ede6;
+      font-size: 12.5px;
+      padding: 7px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .top-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .top-bar-right a {
+      color: #fde047;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      padding: 11px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      border-bottom: 1px solid #e6e2d6;
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      box-shadow: 0 4px 18px rgba(19, 59, 38, 0.06);
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .logo {
+      height: 58px;
+      width: auto;
+      flex-shrink: 0;
+    }
+
+    .logo-text-wrap strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(14px, 1.4vw, 17px);
+      color: var(--forest-dark);
+      line-height: 1.2;
+    }
+
+    .logo-text-wrap span {
+      display: block;
+      font-size: 11.5px;
+      font-style: italic;
+      color: var(--forest-mid);
+    }
+
+    .back-home-btn {
+      background-color: var(--forest-dark);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 25px;
+      border: 1.5px solid var(--gold-accent);
+      transition: all 0.25s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .back-home-btn:hover {
+      background-color: var(--gold-accent);
+      color: var(--forest-dark);
+      transform: translateY(-2px);
+    }
+
+    .donate-page-wrapper {
+      max-width: 1120px;
+      margin: 24px auto 44px;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+      animation: riseFade 0.55s ease;
+    }
+
+    .impact-story-card {
+      background: linear-gradient(155deg, var(--forest-dark) 0%, #0d2b1b 60%, #194d32 100%);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 32px 28px;
+      border-bottom: 5px solid var(--gold-accent);
+      box-shadow: 0 16px 38px rgba(19, 59, 38, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .impact-story-card::after {
+      content: "";
+      position: absolute;
+      top: -50px;
+      right: -50px;
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(234, 179, 8, 0.2), transparent 70%);
+      pointer-events: none;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--gold-accent);
+      color: var(--forest-dark);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .impact-story-card h1 {
+      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+      line-height: 1.18;
+      margin-bottom: 6px;
+    }
+
+    .script-highlight {
+      font-family: 'Caveat', cursive;
+      font-size: clamp(1.55rem, 2.4vw, 1.95rem);
+      font-weight: 700;
+      color: #fde047;
+      margin-bottom: 12px;
+    }
+
+    .impact-story-card p.lead-desc {
+      font-size: 14.5px;
+      color: #d7ebe0;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .story-visual-strip {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(234, 179, 8, 0.35);
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+    }
+
+    .story-visual-strip img {
+      width: 78px;
+      height: 78px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 2px solid var(--gold-accent);
+      flex-shrink: 0;
+      animation: floatSlow 4s ease-in-out infinite;
+    }
+
+    .story-visual-strip strong {
+      display: block;
+      font-size: 14.5px;
+      color: #fde047;
+      margin-bottom: 2px;
+    }
+
+    .story-visual-strip span {
+      font-size: 12.8px;
+      color: #e4f1ea;
+      line-height: 1.4;
+      display: block;
+    }
+
+    .seva-checklist {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .seva-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.8px;
+      color: #e6f2eb;
+    }
+
+    .seva-tick {
+      width: 21px;
+      height: 21px;
+      border-radius: 50%;
+      background-color: var(--gold-accent);
+      color: var(--forest-dark);
+      font-weight: 800;
+      font-size: 11.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .trust-badges-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .compliance-chip {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+
+    .donation-form-card {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 28px 28px 26px;
+      border: 1px solid #e5e0d3;
+      border-top: 6px solid var(--gold-accent);
+      box-shadow: 0 18px 44px rgba(19, 59, 38, 0.12);
+    }
+
+    .form-card-header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .form-card-header h2 {
+      font-size: clamp(22px, 2.8vw, 27px);
+      color: var(--forest-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .heart-pulse-icon {
+      width: 26px;
+      height: 26px;
+      animation: pulseHeart 1.8s infinite ease-in-out;
+    }
+
+    .form-card-header p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .preset-amounts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .amount-chip-btn {
+      background-color: var(--cream-bg);
+      border: 1.5px solid #cbd5ce;
+      color: var(--forest-dark);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 9px 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .amount-chip-btn:hover,
+    .amount-chip-btn.selected {
+      background-color: var(--forest-dark);
+      color: #ffffff;
+      border-color: var(--forest-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 5px 12px rgba(19, 59, 38, 0.2);
+    }
+
+    .selected-impact-banner {
+      background: var(--emerald-soft);
+      border-left: 3.5px solid var(--forest-mid);
+      color: var(--forest-dark);
+      font-size: 12.8px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 14px;
+    }
+
+    #generalDonationForm label {
+      display: block;
+      margin-top: 11px;
+      font-weight: 600;
+      font-size: 13.5px;
+      color: var(--text-dark);
+    }
+
+    #generalDonationForm input[type="text"],
+    #generalDonationForm input[type="tel"],
+    #generalDonationForm input[type="email"],
+    #generalDonationForm input[type="number"] {
+      width: 100%;
+      padding: 10px 12px;
+      margin-top: 4px;
+      border: 1.5px solid #cbd5ce;
+      border-radius: 9px;
+      font-size: 15px;
+      background-color: var(--cream-bg);
+      transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+    }
+
+    #generalDonationForm input:focus {
+      outline: none;
+      border-color: var(--forest-mid);
+      background-color: #ffffff;
+      box-shadow: 0 0 0 3px rgba(19, 59, 38, 0.1);
+    }
+
+    .form-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .razorpay-submit-btn {
+      background: linear-gradient(135deg, var(--forest-dark), var(--forest-mid));
+      color: #ffffff;
+      border: 2px solid var(--gold-accent);
+      padding: 13px 20px;
+      margin-top: 18px;
+      font-size: 16px;
+      font-weight: 800;
+      width: 100%;
+      border-radius: 30px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.28s ease;
+      animation: pulseGlow 2.6s infinite;
+    }
+
+    .razorpay-submit-btn:hover {
+      background: linear-gradient(135deg, #facc15, var(--gold-accent));
+      color: var(--forest-dark);
+      transform: translateY(-2px);
+    }
+
+    .secure-payment-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .visit-website-divider {
+      margin-top: 16px;
+      padding-top: 15px;
+      border-top: 1px dashed #dcd6c6;
+      text-align: center;
+    }
+
+    .visit-website-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 11px 18px;
+      background-color: var(--emerald-soft);
+      color: var(--forest-dark);
+      border: 1.5px solid var(--forest-mid);
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .visit-website-btn:hover {
+      background-color: var(--forest-dark);
+      color: #ffffff;
+      border-color: var(--gold-accent);
+      transform: translateY(-2px);
+    }
+
+    .site-footer {
+      background: var(--forest-dark);
+      color: #e6efe9;
+      text-align: center;
+      padding: 22px 16px;
+      border-top: 4px solid var(--gold-accent);
+      font-size: 13.5px;
+    }
+
+    .site-footer p {
+      color: #bfd4c7;
+      font-size: 12.5px;
+      margin-top: 3px;
+      font-style: italic;
+    }
+
+    @media (max-width: 900px) {
+      .donate-page-wrapper {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-top: 18px;
+      }
+
+      .donation-form-card {
+        order: -1;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .top-bar {
+        display: none;
+      }
+
+      header {
+        padding: 10px 14px;
+      }
+
+      .logo {
+        height: 48px;
+      }
+
+      .logo-text-wrap strong {
+        font-size: 13px;
+      }
+
+      .logo-text-wrap span {
+        display: none;
+      }
+
+      .donation-form-card,
+      .impact-story-card {
+        padding: 22px 18px;
+      }
+
+      .form-two-col {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <img src="https://img.icons8.com/fluency/48/like.png" alt="Heart" style="width:15px; height:15px;" />
+      <span>100% Transparent • Registered under Indian Registration Act, 1909 • 80G Tax Exemption Available</span>
+    </div>
+    <div class="top-bar-right">
+      <a href="Certificates.html">View 80G &amp; 12AB Certificates →</a>
+    </div>
+  </div>
+
+  <header>
+    <a href="index.html" class="logo-container">
+      <img src="SSMCT Logo1.png" alt="Trust Logo" class="logo" />
+      <div class="logo-text-wrap">
+        <strong>Shyamashree Shitala Maa Charitable Trust</strong>
+        <span>Serving Humanity with Love, Compassion &amp; Kindness</span>
+      </div>
+    </a>
+
+    <a href="index.html" class="back-home-btn">🌐 Visit Our Website</a>
+  </header>
+
+  <main class="donate-page-wrapper">
+
+    <section class="impact-story-card">
+      <span class="eyebrow-pill">💛 Kindness Changes Lives</span>
+      <h1>Be the Reason Someone Smiles Today</h1>
+      <div class="script-highlight">Every Small Contribution Creates a Big Impact...</div>
+      <p class="lead-desc">
+        Your generosity directly fuels our grassroots initiatives across Howrah and West Bengal—delivering hot meals, free eye &amp; health check-ups, medicines, books, and dignity to underserved families.
+      </p>
+
+      <div class="story-visual-strip">
+        <img
+          src="Donate Now Logo.png"
+          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=400&q=80';"
+          alt="Helping Hands"
+        />
+        <div>
+          <strong>3,000+ Lives Touched Across 15+ Drives</strong>
+          <span>Over 85% of every rupee goes directly towards food security, healthcare, and student education.</span>
+        </div>
+      </div>
+
+      <div class="seva-checklist">
+        <div class="seva-item">
+          <span class="seva-tick">✓</span>
+          <span><strong>Shitala Canteen &amp; Food Drives:</strong> Nutritious warm meals for the hungry and elderly.</span>
+        </div>
+        <div class="seva-item">
+          <span class="seva-tick">✓</span>
+          <span><strong>Free Eye &amp; Health Camps:</strong> Screenings, spectacles, and essential medicines for rural families.</span>
+        </div>
+        <div class="seva-item">
+          <span class="seva-tick">✓</span>
+          <span><strong>Education &amp; Women Empowerment:</strong> Books, scholarships, and self-reliance support.</span>
+        </div>
+      </div>
+
+      <div class="trust-badges-wrap">
+        <span class="compliance-chip">✓ 80G Tax Exemption</span>
+        <span class="compliance-chip">✓ 12AB Certified</span>
+        <span class="compliance-chip">✓ NITI Aayog Darpan</span>
+        <span class="compliance-chip">✓ CSR-1 Registered</span>
+      </div>
+    </section>
+
+    <section class="donation-form-card">
+      <div class="form-card-header">
+        <h2>
+          Make a Donation
+          <img class="heart-pulse-icon" src="https://img.icons8.com/fluency/48/like.png" alt="Heart" />
+        </h2>
+        <p>Select an amount or enter your preferred contribution below</p>
+      </div>
+
+      <div class="preset-amounts-grid">
+        <button type="button" class="amount-chip-btn" onclick="pickPresetAmount(this, 101, '₹101 helps serve warm, nutritious meals through Shitala Canteen!')">₹101</button>
+        <button type="button" class="amount-chip-btn" onclick="pickPresetAmount(this, 251, '₹251 provides essential notebooks and study kits for a student!')">₹251</button>
+        <button type="button" class="amount-chip-btn selected" onclick="pickPresetAmount(this, 501, '₹501 supports basic health check-ups and medicines for families!')">₹501</button>
+        <button type="button" class="amount-chip-btn" onclick="pickPresetAmount(this, 1001, '₹1,001 helps provide eye care & spectacles for senior citizens!')">₹1,001</button>
+        <button type="button" class="amount-chip-btn" onclick="pickPresetAmount(this, 2501, '₹2,501 sponsors skill training & empowerment kits for women!')">₹2,501</button>
+        <button type="button" class="amount-chip-btn" onclick="focusCustomAmount(this)">Custom ₹</button>
+      </div>
+
+      <div class="selected-impact-banner" id="impactPreviewNote">
+        ₹501 supports basic health check-ups and medicines for families!
+      </div>
+
+      <form id="generalDonationForm">
+        <label for="name">Name *</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <div class="form-two-col">
+          <div>
+            <label for="mobile">Mobile No *</label>
+            <input type="tel" id="mobile" placeholder="10-digit mobile number" required>
+          </div>
+          <div>
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+
+        <label for="address">Address *</label>
+        <input type="text" id="address" placeholder="City, State / Full Address" required>
+
+        <div class="form-two-col">
+          <div>
+            <label for="pan">PAN (Optional for 80G)</label>
+            <input type="text" id="pan" placeholder="ABCDE1234F" style="text-transform:uppercase;">
+          </div>
+          <div>
+            <label for="amount">Donation Amount (₹)*</label>
+            <input type="number" id="amount" value="501" required min="1">
+          </div>
+        </div>
+
+        <button type="submit" class="razorpay-submit-btn">Donate Now ✅</button>
+      </form>
+
+      <div class="secure-payment-note">
+        <span>🔒</span>
+        <span>Secured by <strong>Razorpay</strong> • UPI, QR, Cards &amp; NetBanking Supported</span>
+      </div>
+
+      <div class="visit-website-divider">
+        <a href="index.html" class="visit-website-btn">🌐 Visit Our Website →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 Shyamashree Shitala Maa Charitable Trust. All rights reserved.
+    <p>Howrah District, West Bengal • Contact: +91 9123340886 • info@ssmctrust.org</p>
+  </footer>
+
+  <script>
+    function pickPresetAmount(btn, amt, noteText) {
+      document.querySelectorAll('.amount-chip-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      document.getElementById('amount').value = amt;
+      document.getElementById('impactPreviewNote').textContent = noteText;
+    }
+
+    function focusCustomAmount(btn) {
+      document.querySelectorAll('.amount-chip-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      const amtInput = document.getElementById('amount');
+      amtInput.value = '';
+      amtInput.focus();
+      document.getElementById('impactPreviewNote').textContent = 'Every contribution—big or small—directly supports someone in need!';
+    }
+  </script>
+
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+  <script>
+    const razorpayKey = "rzp_live_RyvBMwV4crOZwu";
+    const workerAPI = "https://trust.sitalamaashyamashree.workers.dev/";
+
+    document.getElementById("generalDonationForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      let donation = {
+        name: document.getElementById("name").value,
+        mobile: document.getElementById("mobile").value,
+        email: document.getElementById("email").value,
+        address: document.getElementById("address").value,
+        pan: document.getElementById("pan").value,
+        amount: document.getElementById("amount").value
+      };
+
+      let options = {
+        key: razorpayKey,
+        amount: donation.amount * 100,
+        currency: "INR",
+        name: "Shyamashree Shitala Maa Charitable Trust",
+        description: "Donation",
+
+        handler: function (response) {
+          donation.paymentId = response.razorpay_payment_id;
+
+          console.log("Sending to Worker:", donation);
+
+          fetch(workerAPI, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(donation)
+          })
+          .then(res => res.text())
+          .then(data => console.log("Worker Response:", data))
+          .catch(err => console.error("Worker Error:", err));
+
+          alert("Thank you! Payment Successful.");
+          document.getElementById("generalDonationForm").reset();
+        }
+      };
+
+      new Razorpay(options).open();
+    });
+  </script>
+
+</body>
+</html>
