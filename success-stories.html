@@ -42,7 +42,7 @@
 
     body {
       font-family: 'Inter', sans-serif;
-      background: radial-gradient(circle at top right, #f3f7f4 0%, var(--cream-bg) 55%, #f5efe0 100%);
+      background: radial-gradient(circle at top right, #eef6f1 0%, var(--cream-bg) 52%, #f4eddb 100%);
       color: var(--text-dark);
       line-height: 1.55;
       overflow-x: hidden;
@@ -53,12 +53,16 @@
       font-family: 'Playfair Display', Georgia, serif;
     }
 
-    @keyframes cardRiseIn {
-      from {
+    @keyframes cascadeRise {
+      0% {
         opacity: 0;
-        transform: translateY(20px) scale(0.97);
+        transform: translateY(24px) scale(0.95);
       }
-      to {
+      70% {
+        opacity: 1;
+        transform: translateY(-3px) scale(1.01);
+      }
+      100% {
         opacity: 1;
         transform: translateY(0) scale(1);
       }
@@ -67,27 +71,48 @@
     @keyframes pulsePlay {
       0%, 100% {
         transform: translate(-50%, -50%) scale(1);
-        box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.75), 0 8px 22px rgba(0, 0, 0, 0.45);
+        box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.8), 0 10px 26px rgba(0, 0, 0, 0.5);
       }
       50% {
-        transform: translate(-50%, -50%) scale(1.13);
-        box-shadow: 0 0 0 14px rgba(234, 179, 8, 0), 0 10px 26px rgba(0, 0, 0, 0.55);
+        transform: translate(-50%, -50%) scale(1.14);
+        box-shadow: 0 0 0 16px rgba(234, 179, 8, 0), 0 12px 30px rgba(0, 0, 0, 0.6);
       }
     }
 
     @keyframes floatBadge {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-4px); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes sparkleDrift {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        opacity: 0.35;
+      }
+      50% {
+        transform: translateY(-18px) scale(1.3);
+        opacity: 0.9;
+      }
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-140%) skewX(-20deg); }
+      100% { transform: translateX(260%) skewX(-20deg); }
+    }
+
+    @keyframes heroAura {
+      0%, 100% { box-shadow: 0 16px 38px rgba(19, 59, 38, 0.2); }
+      50% { box-shadow: 0 20px 46px rgba(234, 179, 8, 0.26); }
     }
 
     @keyframes zoomModal {
-      from { opacity: 0; transform: scale(0.9); }
+      from { opacity: 0; transform: scale(0.88); }
       to { opacity: 1; transform: scale(1); }
     }
 
     .top-nav-strip {
       background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
+      backdrop-filter: blur(12px);
       padding: 10px 28px;
       display: flex;
       justify-content: space-between;
@@ -116,6 +141,11 @@
     .brand-mini img {
       height: 44px;
       width: auto;
+      transition: transform 0.3s ease;
+    }
+
+    .brand-mini:hover img {
+      transform: rotate(-4deg) scale(1.06);
     }
 
     .brand-mini strong {
@@ -154,23 +184,23 @@
 
     .page-wrapper {
       max-width: 1180px;
-      margin: 22px auto 40px;
+      margin: 22px auto 44px;
       padding: 0 16px;
     }
 
     .stories-hero {
-      background: linear-gradient(135deg, #0d2e1d 0%, var(--forest-dark) 55%, #1d5438 100%);
-      border-radius: 20px;
-      padding: 34px 30px;
+      background: linear-gradient(135deg, #0b2618 0%, var(--forest-dark) 50%, #1d5438 100%);
+      border-radius: 22px;
+      padding: 36px 32px;
       color: #ffffff;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 24px;
       flex-wrap: wrap;
-      border-bottom: 4px solid var(--gold-accent);
-      box-shadow: 0 14px 34px rgba(19, 59, 38, 0.18);
-      margin-bottom: 28px;
+      border-bottom: 5px solid var(--gold-accent);
+      animation: heroAura 5s ease-in-out infinite;
+      margin-bottom: 24px;
       position: relative;
       overflow: hidden;
     }
@@ -178,13 +208,23 @@
     .stories-hero::after {
       content: "";
       position: absolute;
-      top: -45px;
-      right: -45px;
-      width: 210px;
-      height: 210px;
+      top: -50px;
+      right: -50px;
+      width: 230px;
+      height: 230px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(234, 179, 8, 0.22), transparent 70%);
+      background: radial-gradient(circle, rgba(234, 179, 8, 0.24), transparent 70%);
       pointer-events: none;
+    }
+
+    .sparkle-dot {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold-accent);
+      pointer-events: none;
+      animation: sparkleDrift 4s ease-in-out infinite;
     }
 
     .hero-text-box {
@@ -195,26 +235,27 @@
 
     .initiative-pill {
       display: inline-block;
-      background-color: var(--gold-accent);
+      background: linear-gradient(90deg, #facc15, var(--gold-accent));
       color: var(--forest-dark);
       font-size: 11.5px;
       font-weight: 800;
-      letter-spacing: 0.4px;
-      padding: 5px 14px;
+      letter-spacing: 0.5px;
+      padding: 5px 15px;
       border-radius: 999px;
       margin-bottom: 10px;
       text-transform: uppercase;
+      box-shadow: 0 4px 12px rgba(234, 179, 8, 0.35);
     }
 
     .stories-hero h1 {
-      font-size: clamp(1.95rem, 3.8vw, 2.85rem);
+      font-size: clamp(2rem, 3.8vw, 2.95rem);
       line-height: 1.15;
       margin-bottom: 6px;
     }
 
     .hero-script-sub {
       font-family: 'Caveat', cursive;
-      font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+      font-size: clamp(1.5rem, 2.5vw, 1.95rem);
       font-weight: 700;
       color: #fde047;
       margin-bottom: 6px;
@@ -236,21 +277,27 @@
     .mini-stat-pill {
       background: rgba(255, 255, 255, 0.11);
       backdrop-filter: blur(8px);
-      border: 1px solid rgba(234, 179, 8, 0.5);
+      border: 1px solid rgba(234, 179, 8, 0.55);
       border-radius: 16px;
-      padding: 13px 18px;
+      padding: 14px 18px;
       text-align: center;
-      min-width: 105px;
+      min-width: 106px;
       animation: floatBadge 3.5s ease-in-out infinite;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .mini-stat-pill:hover {
+      transform: scale(1.06);
+      background: rgba(234, 179, 8, 0.22);
     }
 
     .mini-stat-pill:nth-child(2) {
-      animation-delay: 0.4s;
+      animation-delay: 0.45s;
     }
 
     .mini-stat-pill strong {
       display: block;
-      font-size: 1.45rem;
+      font-size: 1.5rem;
       font-weight: 800;
       color: var(--gold-accent);
       line-height: 1.1;
@@ -260,6 +307,103 @@
       font-size: 11.5px;
       color: #e6f2eb;
       font-weight: 600;
+    }
+
+    .spotlight-banner {
+      background: linear-gradient(135deg, #ffffff 0%, #f5faf7 60%, #fefce8 100%);
+      border-radius: 20px;
+      border: 1.5px solid #e2dcc8;
+      border-left: 6px solid var(--gold-accent);
+      box-shadow: 0 12px 30px rgba(19, 59, 38, 0.08);
+      padding: 22px 24px;
+      margin-bottom: 30px;
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 24px;
+      align-items: center;
+      animation: cascadeRise 0.5s ease;
+    }
+
+    .spotlight-photo {
+      position: relative;
+      height: 190px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 3px solid var(--forest-dark);
+      box-shadow: 0 8px 20px rgba(19, 59, 38, 0.16);
+    }
+
+    .spotlight-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .spotlight-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--forest-dark);
+      color: var(--gold-accent);
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid var(--gold-accent);
+    }
+
+    .spotlight-content h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.3rem, 2.4vw, 1.65rem);
+      color: var(--forest-dark);
+      margin-bottom: 5px;
+    }
+
+    .spotlight-quote {
+      font-size: 14.5px;
+      color: #2c3e33;
+      font-style: italic;
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+
+    .spotlight-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .spotlight-watch-btn {
+      background: linear-gradient(135deg, var(--forest-dark), var(--forest-mid));
+      color: #ffffff;
+      border: 1.5px solid var(--gold-accent);
+      padding: 8px 18px;
+      border-radius: 25px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.25s ease;
+    }
+
+    .spotlight-watch-btn:hover {
+      background: var(--gold-accent);
+      color: var(--forest-dark);
+      transform: translateY(-2px);
+    }
+
+    .spotlight-tag {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--forest-mid);
+      background: var(--emerald-soft);
+      padding: 5px 12px;
+      border-radius: 20px;
     }
 
     .section-heading-bar {
@@ -272,7 +416,7 @@
     }
 
     .section-heading-bar h2 {
-      font-size: clamp(1.45rem, 2.8vw, 2rem);
+      font-size: clamp(1.5rem, 2.8vw, 2.05rem);
       color: var(--forest-dark);
       line-height: 1.2;
     }
@@ -293,13 +437,14 @@
     }
 
     .video-testimonials-section {
-      margin-bottom: 34px;
+      margin-bottom: 36px;
     }
 
     .video-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 20px;
+      perspective: 1000px;
     }
 
     .video-card {
@@ -311,20 +456,38 @@
       cursor: pointer;
       display: flex;
       flex-direction: column;
-      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.34s ease, border-color 0.34s ease;
-      animation: cardRiseIn 0.45s ease both;
+      position: relative;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.36s ease, border-color 0.36s ease;
+      animation: cascadeRise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .video-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+      transform: translateX(-140%) skewX(-20deg);
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .video-card:hover::before {
+      animation: shimmerSweep 0.85s ease forwards;
     }
 
     .video-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 18px 34px rgba(19, 59, 38, 0.16);
+      transform: translateY(-8px) rotateX(2deg);
+      box-shadow: 0 20px 38px rgba(19, 59, 38, 0.18);
       border-color: var(--gold-accent);
     }
 
     .video-thumb-box {
       position: relative;
       width: 100%;
-      height: 215px;
+      height: 220px;
       background-color: #102419;
       overflow: hidden;
     }
@@ -333,7 +496,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(13, 46, 29, 0.78) 0%, rgba(13, 46, 29, 0.12) 55%, transparent 100%);
+      background: linear-gradient(to top, rgba(13, 46, 29, 0.82) 0%, rgba(13, 46, 29, 0.12) 55%, transparent 100%);
       pointer-events: none;
     }
 
@@ -343,12 +506,12 @@
       height: 100%;
       object-fit: cover;
       display: block;
-      transition: transform 0.55s ease;
+      transition: transform 0.6s ease;
     }
 
     .video-card:hover .video-thumb-box video,
     .video-card:hover .video-thumb-box img {
-      transform: scale(1.07);
+      transform: scale(1.09);
     }
 
     .video-badge-top {
@@ -383,8 +546,8 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      width: 54px;
-      height: 54px;
+      width: 56px;
+      height: 56px;
       border-radius: 50%;
       background: linear-gradient(135deg, #facc15, var(--gold-accent));
       color: var(--forest-dark);
@@ -441,10 +604,16 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
+      transition: transform 0.25s ease;
+    }
+
+    .video-card:hover .watch-video-link {
+      transform: translateX(4px);
+      color: var(--forest-dark);
     }
 
     .written-stories-section {
-      margin-bottom: 30px;
+      margin-bottom: 32px;
     }
 
     .filter-pills-bar {
@@ -473,6 +642,7 @@
     .story-filter-chip:hover {
       background: var(--emerald-soft);
       border-color: var(--forest-mid);
+      transform: translateY(-2px);
     }
 
     .story-filter-chip.active {
@@ -480,6 +650,7 @@
       color: var(--gold-accent);
       border-color: var(--forest-dark);
       font-weight: 700;
+      box-shadow: 0 4px 12px rgba(19, 59, 38, 0.2);
     }
 
     .stories-grid {
@@ -497,19 +668,19 @@
       overflow: hidden;
       display: grid;
       grid-template-columns: 195px 1fr;
-      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-      animation: cardRiseIn 0.45s ease both;
+      transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+      animation: cascadeRise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
     .story-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 16px 32px rgba(19, 59, 38, 0.14);
+      transform: translateY(-6px);
+      box-shadow: 0 18px 34px rgba(19, 59, 38, 0.15);
       border-color: var(--gold-accent);
     }
 
     .story-photo-col {
       position: relative;
-      min-height: 220px;
+      min-height: 230px;
       background: #e4efe8;
       overflow: hidden;
     }
@@ -524,7 +695,7 @@
     }
 
     .story-card:hover .story-photo-col img {
-      transform: scale(1.06);
+      transform: scale(1.07);
     }
 
     .story-content-col {
@@ -569,14 +740,38 @@
       margin-bottom: 12px;
     }
 
-    .impact-outcome-box {
-      background: var(--cream-bg);
-      border-left: 3px solid var(--gold-accent);
-      padding: 7px 11px;
-      border-radius: 0 8px 8px 0;
-      font-size: 12.2px;
-      font-weight: 700;
+    .before-after-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .ba-pill {
+      padding: 7px 10px;
+      border-radius: 9px;
+      font-size: 11.5px;
+      line-height: 1.35;
+    }
+
+    .ba-pill.before {
+      background: #fdf6ec;
+      border-left: 3px solid #d97706;
+      color: #78350f;
+    }
+
+    .ba-pill.after {
+      background: var(--emerald-soft);
+      border-left: 3px solid var(--forest-mid);
       color: var(--forest-dark);
+      font-weight: 600;
+    }
+
+    .ba-pill strong {
+      display: block;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 1px;
     }
 
     .bottom-cta-banner {
@@ -801,6 +996,10 @@
       .stories-grid {
         grid-template-columns: 1fr;
       }
+
+      .spotlight-banner {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 640px) {
@@ -824,6 +1023,10 @@
       .story-photo-col {
         height: 210px;
       }
+
+      .before-after-strip {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
@@ -843,6 +1046,10 @@
   <div class="page-wrapper">
 
     <section class="stories-hero">
+      <span class="sparkle-dot" style="top:20%; left:55%; animation-delay:0.2s;"></span>
+      <span class="sparkle-dot" style="top:70%; left:64%; animation-delay:1s;"></span>
+      <span class="sparkle-dot" style="top:32%; right:26%; animation-delay:1.8s;"></span>
+
       <div class="hero-text-box">
         <span class="initiative-pill">🌟 Voices of Hope &amp; Transformation</span>
         <h1>Success Stories</h1>
@@ -858,6 +1065,23 @@
         <div class="mini-stat-pill">
           <strong>15+</strong>
           <span>Drives Held</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="spotlight-banner">
+      <div class="spotlight-photo">
+        <img src="Phulmoni Murmu - 79.jpg.jpeg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=85';" alt="Phulmoni Murmu">
+        <span class="spotlight-badge">⭐ Featured Impact</span>
+      </div>
+      <div class="spotlight-content">
+        <h3>From Blurred Shadows to Clear Sight at Age 79</h3>
+        <p class="spotlight-quote">
+          “For three years I could barely recognize faces after sunset. When the Trust's doctors came to Patharpratima and gifted me prescription glasses free of cost, my world became bright again.” — <strong>Phulmoni Murmu</strong>
+        </p>
+        <div class="spotlight-actions">
+          <button type="button" class="spotlight-watch-btn" onclick="openVideoLightbox(0)">▶ Watch Video Testimonial</button>
+          <span class="spotlight-tag">👁️ Eye Check-up Camp • Sundarbans</span>
         </div>
       </div>
     </section>
@@ -878,7 +1102,7 @@
       <div class="section-heading-bar">
         <div>
           <h2>📖 Stories of Impact</h2>
-          <p>Filter by initiative to explore how your contributions turn into lasting change.</p>
+          <p>Explore Before &amp; After transformations across our grassroots initiatives.</p>
         </div>
       </div>
 
@@ -986,8 +1210,9 @@
         location: "Patharpratima, South 24 Parganas",
         photo: "Phulmoni Murmu - 79.jpg.jpeg",
         fallback: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=80",
-        story: "Living in a remote Sundarbans village, Phulmoni devi had suffered from cloudy vision for nearly three years and could not afford a trip to a city eye hospital. At our February 2026 outreach camp, doctors examined her eyes and provided custom prescription glasses on the spot.",
-        outcome: "✓ Restored clear daily vision & independent mobility at zero cost"
+        story: "Living in a remote Sundarbans village, Phulmoni devi suffered from cloudy vision for three years and could not afford a trip to a city eye hospital. At our outreach camp, doctors examined her eyes and provided custom glasses on the spot.",
+        before: "Struggled with blurry vision & walking after sunset",
+        after: "Clear daily sight & independent mobility at zero cost"
       },
       {
         project: "Books Distribution",
@@ -996,7 +1221,8 @@
         photo: "Books Distribution.png",
         fallback: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=500&q=80",
         story: "When schools reopened for the new academic session, several children from daily-wage households lacked basic textbooks and exercise copies. Through our Books Distribution drive, each child received a complete year-long study kit.",
-        outcome: "✓ 200+ textbooks & stationery kits delivered to students"
+        before: "Shared torn books or missed homework due to lack of copies",
+        after: "200+ complete textbook & stationery sets delivered"
       },
       {
         project: "Women Empowerment",
@@ -1005,7 +1231,8 @@
         photo: "card04.jpeg",
         fallback: "https://images.unsplash.com/photo-1599058917212-d750089bc08a?auto=format&fit=crop&w=500&q=80",
         story: "Seeking financial stability for her family, Mina joined our community tailoring and skill-development workshop. Alongside practical training, participants received awareness guidance on health, hygiene, and self-reliance.",
-        outcome: "✓ Enabled home-based livelihood & confidence for 35+ women"
+        before: "No independent source of household income",
+        after: "Home-based tailoring livelihood for 35+ women"
       },
       {
         project: "Free Food Distribution",
@@ -1014,7 +1241,8 @@
         photo: "Free Food Distribution.jpg",
         fallback: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=500&q=80",
         story: "During lean workdays, elderly residents living alone often skip meals. Our volunteers organize regular cooked-meal drives and Shitala Canteen sessions so every elder and child receives wholesome food with warmth.",
-        outcome: "✓ 500+ freshly cooked nutritious meals served with dignity"
+        before: "Irregular meals during low-wage & monsoon days",
+        after: "500+ freshly cooked nutritious meals served with dignity"
       },
       {
         project: "Old Garments Distribution",
@@ -1023,7 +1251,8 @@
         photo: "Sabitri Das - 71.jpg.jpeg",
         fallback: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80",
         story: "Ahead of the winter chill, our team collected, sanitized, and sorted clean sarees, children's outfits, and warm shawls by size so families could select garments that fit comfortably.",
-        outcome: "✓ 2,000+ clean garments & winter shawls distributed"
+        before: "Lacked warm winter layers & everyday cotton sarees",
+        after: "2,000+ clean garments & winter shawls distributed"
       },
       {
         project: "Health Check-up Camp",
@@ -1032,7 +1261,8 @@
         photo: "Gita Murmu - 73.jpg.jpeg",
         fallback: "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=500&q=80",
         story: "Many senior citizens in rural pockets neglect blood pressure, sugar, and joint pain due to travel costs. Our medical camp brought general physicians and free essential medicines right to their doorstep.",
-        outcome: "✓ 300+ beneficiaries screened with free medicines"
+        before: "Untreated hypertension & joint pain due to clinic distance",
+        after: "300+ beneficiaries screened with free medicines"
       }
     ];
 
@@ -1136,7 +1366,16 @@
               <div class="story-loc">📍 ${item.location}</div>
               <p class="story-narrative">${item.story}</p>
             </div>
-            <div class="impact-outcome-box">${item.outcome}</div>
+            <div class="before-after-strip">
+              <div class="ba-pill before">
+                <strong>Before</strong>
+                ${item.before}
+              </div>
+              <div class="ba-pill after">
+                <strong>After</strong>
+                ${item.after}
+              </div>
+            </div>
           </div>
         </article>
       `).join("");
