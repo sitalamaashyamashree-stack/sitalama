@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Success Stories & Video Testimonials | Shyamashree Shitala Maa Charitable Trust</title>
+  <meta name="description" content="Read real-life success stories and watch video testimonials of individuals and communities transformed by Shyamashree Shitala Maa Charitable Trust in West Bengal.">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-149NCZ03L5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-149NCZ03L5');
+  </script>
+
+  <style>
+    :root {
+      --forest-dark: #133b26;
+      --forest-mid: #1d5236;
+      --forest-light: #3b8c61;
+      --emerald-soft: #eaf3ed;
+      --cream-bg: #fbf9f3;
+      --cream-card: #f3efe4;
+      --gold-accent: #eab308;
+      --gold-hover: #ca8a04;
+      --text-dark: #1a2e22;
+      --text-muted: #4b5e53;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top right, #f3f7f4 0%, var(--cream-bg) 55%, #f5efe0 100%);
+      color: var(--text-dark);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3.serif-title {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    @keyframes cardRiseIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes pulsePlay {
+      0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+        box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.75), 0 8px 22px rgba(0, 0, 0, 0.45);
+      }
+      50% {
+        transform: translate(-50%, -50%) scale(1.13);
+        box-shadow: 0 0 0 14px rgba(234, 179, 8, 0), 0 10px 26px rgba(0, 0, 0, 0.55);
+      }
+    }
+
+    @keyframes floatBadge {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes zoomModal {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .top-nav-strip {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      padding: 10px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5e0d3;
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      box-shadow: 0 3px 14px rgba(19, 59, 38, 0.06);
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--forest-dark);
+    }
+
+    .brand-mini img {
+      height: 44px;
+      width: auto;
+    }
+
+    .brand-mini strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 15.5px;
+      line-height: 1.2;
+    }
+
+    .brand-tagline {
+      font-family: 'Caveat', cursive;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--forest-mid);
+      padding-left: 14px;
+      border-left: 2px solid #d5e0d9;
+    }
+
+    .back-home-btn {
+      background-color: var(--forest-dark);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 25px;
+      border: 1.5px solid var(--gold-accent);
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .back-home-btn:hover {
+      background-color: var(--gold-accent);
+      color: var(--forest-dark);
+      transform: translateY(-2px);
+    }
+
+    .page-wrapper {
+      max-width: 1180px;
+      margin: 22px auto 40px;
+      padding: 0 16px;
+    }
+
+    .stories-hero {
+      background: linear-gradient(135deg, #0d2e1d 0%, var(--forest-dark) 55%, #1d5438 100%);
+      border-radius: 20px;
+      padding: 34px 30px;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      border-bottom: 4px solid var(--gold-accent);
+      box-shadow: 0 14px 34px rgba(19, 59, 38, 0.18);
+      margin-bottom: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stories-hero::after {
+      content: "";
+      position: absolute;
+      top: -45px;
+      right: -45px;
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(234, 179, 8, 0.22), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-text-box {
+      max-width: 650px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .initiative-pill {
+      display: inline-block;
+      background-color: var(--gold-accent);
+      color: var(--forest-dark);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .stories-hero h1 {
+      font-size: clamp(1.95rem, 3.8vw, 2.85rem);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .hero-script-sub {
+      font-family: 'Caveat', cursive;
+      font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+      font-weight: 700;
+      color: #fde047;
+      margin-bottom: 6px;
+    }
+
+    .stories-hero p {
+      font-size: 14.5px;
+      color: #dcebe2;
+    }
+
+    .hero-stats-cluster {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .mini-stat-pill {
+      background: rgba(255, 255, 255, 0.11);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(234, 179, 8, 0.5);
+      border-radius: 16px;
+      padding: 13px 18px;
+      text-align: center;
+      min-width: 105px;
+      animation: floatBadge 3.5s ease-in-out infinite;
+    }
+
+    .mini-stat-pill:nth-child(2) {
+      animation-delay: 0.4s;
+    }
+
+    .mini-stat-pill strong {
+      display: block;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--gold-accent);
+      line-height: 1.1;
+    }
+
+    .mini-stat-pill span {
+      font-size: 11.5px;
+      color: #e6f2eb;
+      font-weight: 600;
+    }
+
+    .section-heading-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .section-heading-bar h2 {
+      font-size: clamp(1.45rem, 2.8vw, 2rem);
+      color: var(--forest-dark);
+      line-height: 1.2;
+    }
+
+    .section-heading-bar p {
+      font-size: 13.8px;
+      color: var(--text-muted);
+    }
+
+    .section-tag-pill {
+      background: var(--emerald-soft);
+      color: var(--forest-dark);
+      border: 1px solid #c5ded0;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 20px;
+    }
+
+    .video-testimonials-section {
+      margin-bottom: 34px;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .video-card {
+      background: #ffffff;
+      border-radius: 18px;
+      border: 1px solid #e5e0d3;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(19, 59, 38, 0.08);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.34s ease, border-color 0.34s ease;
+      animation: cardRiseIn 0.45s ease both;
+    }
+
+    .video-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 34px rgba(19, 59, 38, 0.16);
+      border-color: var(--gold-accent);
+    }
+
+    .video-thumb-box {
+      position: relative;
+      width: 100%;
+      height: 215px;
+      background-color: #102419;
+      overflow: hidden;
+    }
+
+    .video-thumb-box::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(13, 46, 29, 0.78) 0%, rgba(13, 46, 29, 0.12) 55%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .video-thumb-box video,
+    .video-thumb-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+
+    .video-card:hover .video-thumb-box video,
+    .video-card:hover .video-thumb-box img {
+      transform: scale(1.07);
+    }
+
+    .video-badge-top {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(19, 59, 38, 0.92);
+      color: var(--gold-accent);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 20px;
+      border: 1px solid rgba(234, 179, 8, 0.5);
+      z-index: 2;
+    }
+
+    .video-duration-pill {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 12px;
+      z-index: 2;
+    }
+
+    .play-orb-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #facc15, var(--gold-accent));
+      color: var(--forest-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+      animation: pulsePlay 2.2s infinite;
+      z-index: 2;
+    }
+
+    .video-speaker-overlay {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      right: 12px;
+      z-index: 2;
+      color: #ffffff;
+    }
+
+    .video-speaker-overlay strong {
+      display: block;
+      font-size: 14.5px;
+      line-height: 1.2;
+    }
+
+    .video-speaker-overlay span {
+      font-size: 11.5px;
+      color: #fde047;
+      font-weight: 600;
+    }
+
+    .video-card-body {
+      padding: 15px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex-grow: 1;
+    }
+
+    .video-quote {
+      font-size: 13.5px;
+      color: #36493e;
+      font-style: italic;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+
+    .watch-video-link {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--forest-mid);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .written-stories-section {
+      margin-bottom: 30px;
+    }
+
+    .filter-pills-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+      scrollbar-width: thin;
+    }
+
+    .story-filter-chip {
+      background: #ffffff;
+      color: var(--text-dark);
+      border: 1px solid #d8d2c3;
+      padding: 6px 15px;
+      border-radius: 22px;
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      flex-shrink: 0;
+    }
+
+    .story-filter-chip:hover {
+      background: var(--emerald-soft);
+      border-color: var(--forest-mid);
+    }
+
+    .story-filter-chip.active {
+      background: var(--forest-dark);
+      color: var(--gold-accent);
+      border-color: var(--forest-dark);
+      font-weight: 700;
+    }
+
+    .stories-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .story-card {
+      background: #ffffff;
+      border-radius: 18px;
+      border: 1px solid #e5e0d3;
+      border-top: 4px solid var(--forest-dark);
+      box-shadow: 0 7px 20px rgba(19, 59, 38, 0.06);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 195px 1fr;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      animation: cardRiseIn 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 32px rgba(19, 59, 38, 0.14);
+      border-color: var(--gold-accent);
+    }
+
+    .story-photo-col {
+      position: relative;
+      min-height: 220px;
+      background: #e4efe8;
+      overflow: hidden;
+    }
+
+    .story-photo-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+
+    .story-card:hover .story-photo-col img {
+      transform: scale(1.06);
+    }
+
+    .story-content-col {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .story-proj-tag {
+      display: inline-block;
+      width: fit-content;
+      background: var(--emerald-soft);
+      color: var(--forest-dark);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 7px;
+      border: 1px solid #cbe0d3;
+    }
+
+    .story-content-col h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--forest-dark);
+      margin-bottom: 3px;
+      line-height: 1.25;
+    }
+
+    .story-loc {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--forest-mid);
+      margin-bottom: 9px;
+    }
+
+    .story-narrative {
+      font-size: 13.5px;
+      color: #36493e;
+      line-height: 1.55;
+      margin-bottom: 12px;
+    }
+
+    .impact-outcome-box {
+      background: var(--cream-bg);
+      border-left: 3px solid var(--gold-accent);
+      padding: 7px 11px;
+      border-radius: 0 8px 8px 0;
+      font-size: 12.2px;
+      font-weight: 700;
+      color: var(--forest-dark);
+    }
+
+    .bottom-cta-banner {
+      background: linear-gradient(135deg, var(--forest-dark) 0%, #0e2e1d 100%);
+      border-radius: 18px;
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      border-bottom: 4px solid var(--gold-accent);
+      box-shadow: 0 10px 24px rgba(19, 59, 38, 0.16);
+    }
+
+    .bottom-cta-banner h2 {
+      font-family: 'Caveat', cursive;
+      font-size: clamp(1.85rem, 3.4vw, 2.4rem);
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+
+    .bottom-cta-banner p {
+      font-size: 13.5px;
+      color: #d6e7dd;
+    }
+
+    .cta-donate-btn {
+      background: linear-gradient(135deg, #facc15, var(--gold-accent));
+      color: var(--forest-dark);
+      border: 2px solid #ffffff;
+      padding: 11px 26px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+      transition: all 0.25s ease;
+    }
+
+    .cta-donate-btn:hover {
+      transform: translateY(-2px) scale(1.04);
+      background: #fde047;
+    }
+
+    .video-lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1250;
+      background: rgba(8, 22, 14, 0.94);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      flex-direction: column;
+    }
+
+    .video-lightbox.active {
+      display: flex;
+    }
+
+    .video-lightbox-box {
+      width: 100%;
+      max-width: 820px;
+      background: #13261c;
+      border-radius: 18px;
+      border: 2px solid var(--gold-accent);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+      animation: zoomModal 0.3s ease;
+    }
+
+    .video-lb-header {
+      background: var(--forest-dark);
+      color: #ffffff;
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid rgba(234, 179, 8, 0.35);
+    }
+
+    .video-lb-header h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      color: #fde047;
+    }
+
+    .video-lb-close {
+      background: #991b1b;
+      color: #ffffff;
+      border: 1px solid #fca5a5;
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .video-lb-player {
+      width: 100%;
+      background: #000000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-lb-player video,
+    .video-lb-player iframe {
+      width: 100%;
+      max-height: 70vh;
+      aspect-ratio: 16 / 9;
+      border: none;
+      display: block;
+    }
+
+    .video-lb-caption {
+      padding: 12px 18px;
+      color: #e6f2eb;
+      font-size: 13.5px;
+      font-style: italic;
+    }
+
+    .donate-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1300;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .donate-modal.active {
+      display: flex;
+    }
+
+    .donate-modal-box {
+      background: #ffffff;
+      width: 100%;
+      max-width: 450px;
+      border-radius: 14px;
+      padding: 24px 26px;
+      border-top: 6px solid var(--forest-dark);
+      position: relative;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.4);
+      animation: zoomModal 0.3s ease;
+    }
+
+    .donate-modal-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      color: var(--forest-dark);
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .donate-modal-box label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 9px;
+      color: var(--text-dark);
+    }
+
+    .donate-modal-box input {
+      width: 100%;
+      padding: 8px 11px;
+      margin-top: 3px;
+      border: 1px solid #cbd5ce;
+      border-radius: 8px;
+      font-size: 14px;
+      background: var(--cream-bg);
+    }
+
+    .donate-submit-btn {
+      width: 100%;
+      margin-top: 16px;
+      padding: 11px;
+      background: var(--forest-dark);
+      color: #ffffff;
+      border: 2px solid var(--gold-accent);
+      border-radius: 25px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .donate-submit-btn:hover {
+      background: var(--gold-accent);
+      color: var(--forest-dark);
+    }
+
+    footer {
+      background: var(--forest-dark);
+      color: #e6efe9;
+      text-align: center;
+      padding: 22px 16px;
+      border-top: 4px solid var(--gold-accent);
+      font-size: 13.5px;
+    }
+
+    footer p {
+      color: #bfd4c7;
+      font-size: 12.5px;
+      margin-top: 3px;
+      font-style: italic;
+    }
+
+    @media (max-width: 980px) {
+      .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stories-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .top-nav-strip {
+        padding: 10px 16px;
+      }
+
+      .brand-mini strong,
+      .brand-tagline {
+        display: none;
+      }
+
+      .video-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .story-card {
+        grid-template-columns: 1fr;
+      }
+
+      .story-photo-col {
+        height: 210px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-nav-strip">
+    <div class="brand-group">
+      <a href="index.html" class="brand-mini">
+        <img src="SSMCT Logo1.png" alt="SSMCT Logo">
+        <strong>Shyamashree Shitala Maa Charitable Trust</strong>
+      </a>
+      <span class="brand-tagline">Real Lives, Real Transformations</span>
+    </div>
+    <a href="index.html" class="back-home-btn">← Back to Home</a>
+  </div>
+
+  <div class="page-wrapper">
+
+    <section class="stories-hero">
+      <div class="hero-text-box">
+        <span class="initiative-pill">🌟 Voices of Hope &amp; Transformation</span>
+        <h1>Success Stories</h1>
+        <div class="hero-script-sub">Real Lives Changed by Your Kindness...</div>
+        <p>Read inspiring journeys and watch heartfelt video testimonials from individuals and rural families across West Bengal whose lives have been uplifted by your support.</p>
+      </div>
+
+      <div class="hero-stats-cluster">
+        <div class="mini-stat-pill">
+          <strong>3,000+</strong>
+          <span>Lives Touched</span>
+        </div>
+        <div class="mini-stat-pill">
+          <strong>15+</strong>
+          <span>Drives Held</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-testimonials-section">
+      <div class="section-heading-bar">
+        <div>
+          <h2>🎥 Video Testimonials</h2>
+          <p>Hear directly from beneficiaries, volunteers, and community members in their own words.</p>
+        </div>
+        <span class="section-tag-pill">👆 Click any video to watch</span>
+      </div>
+
+      <div class="video-grid" id="videoTestimonialsGrid"></div>
+    </section>
+
+    <section class="written-stories-section">
+      <div class="section-heading-bar">
+        <div>
+          <h2>📖 Stories of Impact</h2>
+          <p>Filter by initiative to explore how your contributions turn into lasting change.</p>
+        </div>
+      </div>
+
+      <div class="filter-pills-bar" id="storyFilterBar"></div>
+
+      <div class="stories-grid" id="writtenStoriesGrid"></div>
+    </section>
+
+    <section class="bottom-cta-banner">
+      <div>
+        <h2>Write the Next Story of Hope</h2>
+        <p>Your kindness can help someone see clearly, study further, or receive a warm meal today.</p>
+      </div>
+      <button type="button" class="cta-donate-btn" onclick="openStoriesDonateModal()">
+        ❤️ Donate Now
+      </button>
+    </section>
+
+  </div>
+
+  <div class="video-lightbox" id="videoLightbox">
+    <div class="video-lightbox-box">
+      <div class="video-lb-header">
+        <h4 id="videoLbTitle">Video Testimonial</h4>
+        <button type="button" class="video-lb-close" onclick="closeVideoLightbox()">✖ Close</button>
+      </div>
+      <div class="video-lb-player" id="videoLbPlayer"></div>
+      <div class="video-lb-caption" id="videoLbCaption"></div>
+    </div>
+  </div>
+
+  <div class="donate-modal" id="storiesDonateModal">
+    <div class="donate-modal-box">
+      <span style="position:absolute; top:12px; right:16px; font-size:24px; cursor:pointer; color:#666;" onclick="closeStoriesDonateModal()">&times;</span>
+      <h3>Support More Success Stories 💛</h3>
+      <form id="storiesDonationForm">
+        <label>Name *</label>
+        <input type="text" id="donorName" required>
+
+        <label>Mobile No *</label>
+        <input type="tel" id="donorMobile" required>
+
+        <label>Email *</label>
+        <input type="email" id="donorEmail" required>
+
+        <label>Address *</label>
+        <input type="text" id="donorAddress" required>
+
+        <label>PAN (Optional for 80G)</label>
+        <input type="text" id="donorPan">
+
+        <label>Donation Amount (₹) *</label>
+        <input type="number" id="donorAmount" value="501" required min="1">
+
+        <button type="submit" class="donate-submit-btn">Proceed to Donate ✅</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Shyamashree Shitala Maa Charitable Trust. All rights reserved.
+    <p>Serving Humanity with Love, Compassion &amp; Kindness</p>
+  </footer>
+
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+  <script>
+    const videoTestimonials = [
+      {
+        project: "Eye Check-up Camp",
+        speaker: "Haripada Soren & Village Elders",
+        location: "Patharpratima, South 24 Parganas",
+        duration: "0:45",
+        videoType: "mp4",
+        src: "https://samplelib.com/lib/preview/mp4/sample-5s.mp4",
+        poster: "Eye Checkup Camp Cover.png",
+        quote: "“After receiving free spectacles at the camp, I can walk safely after dusk and see my grandchildren clearly again.”"
+      },
+      {
+        project: "Free Food Distribution",
+        speaker: "Shitala Canteen Community",
+        location: "Howrah District",
+        duration: "1:10",
+        videoType: "mp4",
+        src: "https://samplelib.com/lib/preview/mp4/sample-10s.mp4",
+        poster: "Free Food Distribution.jpg",
+        quote: "“A warm, nutritious meal served with respect gives elderly and daily-wage families strength and dignity.”"
+      },
+      {
+        project: "Books Distribution",
+        speaker: "Students & Guardians",
+        location: "Shibpur, Howrah",
+        duration: "0:55",
+        videoType: "mp4",
+        src: "https://samplelib.com/lib/preview/mp4/sample-5s.mp4",
+        poster: "Books Distribution.png",
+        quote: "“With new textbooks and notebooks in hand, our children go to school with confidence and big dreams.”"
+      }
+    ];
+
+    const successStoriesData = [
+      {
+        project: "Eye Check-up Camp",
+        person: "Phulmoni Murmu (Age 79)",
+        location: "Patharpratima, South 24 Parganas",
+        photo: "Phulmoni Murmu - 79.jpg.jpeg",
+        fallback: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=80",
+        story: "Living in a remote Sundarbans village, Phulmoni devi had suffered from cloudy vision for nearly three years and could not afford a trip to a city eye hospital. At our February 2026 outreach camp, doctors examined her eyes and provided custom prescription glasses on the spot.",
+        outcome: "✓ Restored clear daily vision & independent mobility at zero cost"
+      },
+      {
+        project: "Books Distribution",
+        person: "Rohan Das & 45 Young Learners",
+        location: "Shibpur, Howrah",
+        photo: "Books Distribution.png",
+        fallback: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=500&q=80",
+        story: "When schools reopened for the new academic session, several children from daily-wage households lacked basic textbooks and exercise copies. Through our Books Distribution drive, each child received a complete year-long study kit.",
+        outcome: "✓ 200+ textbooks & stationery kits delivered to students"
+      },
+      {
+        project: "Women Empowerment",
+        person: "Mina Chakraborty & Self-Help Group",
+        location: "Domjur, Howrah",
+        photo: "card04.jpeg",
+        fallback: "https://images.unsplash.com/photo-1599058917212-d750089bc08a?auto=format&fit=crop&w=500&q=80",
+        story: "Seeking financial stability for her family, Mina joined our community tailoring and skill-development workshop. Alongside practical training, participants received awareness guidance on health, hygiene, and self-reliance.",
+        outcome: "✓ Enabled home-based livelihood & confidence for 35+ women"
+      },
+      {
+        project: "Free Food Distribution",
+        person: "Elderly & Daily-Wage Residents",
+        location: "Howrah District",
+        photo: "Free Food Distribution.jpg",
+        fallback: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=500&q=80",
+        story: "During lean workdays, elderly residents living alone often skip meals. Our volunteers organize regular cooked-meal drives and Shitala Canteen sessions so every elder and child receives wholesome food with warmth.",
+        outcome: "✓ 500+ freshly cooked nutritious meals served with dignity"
+      },
+      {
+        project: "Old Garments Distribution",
+        person: "Sabitri Das (Age 71) & Neighbours",
+        location: "Bally, Howrah",
+        photo: "Sabitri Das - 71.jpg.jpeg",
+        fallback: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80",
+        story: "Ahead of the winter chill, our team collected, sanitized, and sorted clean sarees, children's outfits, and warm shawls by size so families could select garments that fit comfortably.",
+        outcome: "✓ 2,000+ clean garments & winter shawls distributed"
+      },
+      {
+        project: "Health Check-up Camp",
+        person: "Gita Murmu (Age 73) & Rural Families",
+        location: "South 24 Parganas",
+        photo: "Gita Murmu - 73.jpg.jpeg",
+        fallback: "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=500&q=80",
+        story: "Many senior citizens in rural pockets neglect blood pressure, sugar, and joint pain due to travel costs. Our medical camp brought general physicians and free essential medicines right to their doorstep.",
+        outcome: "✓ 300+ beneficiaries screened with free medicines"
+      }
+    ];
+
+    function renderVideoTestimonials() {
+      const grid = document.getElementById("videoTestimonialsGrid");
+      grid.innerHTML = videoTestimonials.map((vid, idx) => `
+        <article class="video-card" style="animation-delay:${idx * 0.08}s" onclick="openVideoLightbox(${idx})">
+          <div class="video-thumb-box">
+            <img src="${vid.poster}" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=700&q=80';" alt="${vid.speaker}">
+            <span class="video-badge-top">${vid.project}</span>
+            <span class="video-duration-pill">⏱ ${vid.duration}</span>
+            <div class="play-orb-btn">▶</div>
+            <div class="video-speaker-overlay">
+              <strong>${vid.speaker}</strong>
+              <span>📍 ${vid.location}</span>
+            </div>
+          </div>
+          <div class="video-card-body">
+            <p class="video-quote">${vid.quote}</p>
+            <span class="watch-video-link">▶ Watch Full Testimonial →</span>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function openVideoLightbox(index) {
+      const vid = videoTestimonials[index];
+      if (!vid) return;
+      document.getElementById("videoLbTitle").textContent = `${vid.speaker} • ${vid.project}`;
+      document.getElementById("videoLbCaption").textContent = `${vid.quote} — 📍 ${vid.location}`;
+
+      const playerBox = document.getElementById("videoLbPlayer");
+      if (vid.videoType === "youtube") {
+        playerBox.innerHTML = `<iframe src="${vid.src}?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+      } else {
+        playerBox.innerHTML = `<video src="${vid.src}" poster="${vid.poster}" controls autoplay playsinline></video>`;
+      }
+
+      document.getElementById("videoLightbox").classList.add("active");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeVideoLightbox() {
+      document.getElementById("videoLightbox").classList.remove("active");
+      document.getElementById("videoLbPlayer").innerHTML = "";
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("videoLightbox").addEventListener("click", function (e) {
+      if (e.target === this) closeVideoLightbox();
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && document.getElementById("videoLightbox").classList.contains("active")) {
+        closeVideoLightbox();
+      }
+    });
+
+    const storyCategories = [
+      "All Stories",
+      "Eye Check-up Camp",
+      "Books Distribution",
+      "Women Empowerment",
+      "Free Food Distribution",
+      "Old Garments Distribution",
+      "Health Check-up Camp"
+    ];
+
+    let activeStoryCategory = "All Stories";
+
+    function renderStoryFilters() {
+      const bar = document.getElementById("storyFilterBar");
+      bar.innerHTML = storyCategories.map(cat => `
+        <button type="button" class="story-filter-chip ${cat === activeStoryCategory ? "active" : ""}" onclick="selectStoryFilter('${cat}')">
+          ${cat}
+        </button>
+      `).join("");
+    }
+
+    function selectStoryFilter(cat) {
+      activeStoryCategory = cat;
+      renderStoryFilters();
+      renderWrittenStories();
+    }
+
+    function renderWrittenStories() {
+      const grid = document.getElementById("writtenStoriesGrid");
+      const list = activeStoryCategory === "All Stories"
+        ? successStoriesData
+        : successStoriesData.filter(s => s.project === activeStoryCategory);
+
+      grid.innerHTML = list.map((item, idx) => `
+        <article class="story-card" style="animation-delay:${idx * 0.06}s">
+          <div class="story-photo-col">
+            <img src="${item.photo}" onerror="this.onerror=null; this.src='${item.fallback}';" alt="${item.person}">
+          </div>
+          <div class="story-content-col">
+            <div>
+              <span class="story-proj-tag">${item.project}</span>
+              <h3>${item.person}</h3>
+              <div class="story-loc">📍 ${item.location}</div>
+              <p class="story-narrative">${item.story}</p>
+            </div>
+            <div class="impact-outcome-box">${item.outcome}</div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    renderVideoTestimonials();
+    renderStoryFilters();
+    renderWrittenStories();
+
+    function openStoriesDonateModal() {
+      document.getElementById("storiesDonateModal").classList.add("active");
+    }
+
+    function closeStoriesDonateModal() {
+      document.getElementById("storiesDonateModal").classList.remove("active");
+    }
+
+    const razorpayKey = "rzp_live_RyvBMwV4crOZwu";
+    const workerAPI = "https://trust.sitalamaashyamashree.workers.dev/";
+
+    document.getElementById("storiesDonationForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      let donation = {
+        name: document.getElementById("donorName").value,
+        mobile: document.getElementById("donorMobile").value,
+        email: document.getElementById("donorEmail").value,
+        address: document.getElementById("donorAddress").value,
+        pan: document.getElementById("donorPan").value,
+        amount: document.getElementById("donorAmount").value
+      };
+
+      let options = {
+        key: razorpayKey,
+        amount: donation.amount * 100,
+        currency: "INR",
+        name: "Shyamashree Shitala Maa Charitable Trust",
+        description: "Success Stories & Community Support Donation",
+        handler: function (response) {
+          donation.paymentId = response.razorpay_payment_id;
+          fetch(workerAPI, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(donation)
+          })
+          .then(res => res.text())
+          .then(data => console.log("Worker Response:", data))
+          .catch(err => console.error("Worker Error:", err));
+
+          alert("Thank you! Your donation was successful.");
+          closeStoriesDonateModal();
+        }
+      };
+
+      new Razorpay(options).open();
+    });
+  </script>
+
+</body>
+</html>
