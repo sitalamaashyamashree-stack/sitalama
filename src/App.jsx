@@ -764,7 +764,27 @@ export default function App() {
         </div>
       </footer>
 
-      <button type="button" className="debu-launcher" onClick={() => setDebuOpen(!debuOpen)}>
+      <button type="button" className="debu-launcher" onClick={() => setDebuOpen(!debuOpen)} aria-label="Ask Debu">
+        <svg className="debu-mascot-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="52" fill="#EAF3ED" stroke="#EAB308" strokeWidth="3" />
+          <circle cx="24" cy="54" r="9" fill="#F6C6A5" stroke="#133B26" strokeWidth="2.5" />
+          <circle cx="96" cy="54" r="9" fill="#F6C6A5" stroke="#133B26" strokeWidth="2.5" />
+          <path d="M30 105C30 84 42 76 60 76C78 76 90 84 90 105" fill="#133B26" stroke="#133B26" strokeWidth="2.5" />
+          <path d="M44 79C49 87 71 87 76 79" stroke="#EAB308" strokeWidth="4" strokeLinecap="round" />
+          <circle cx="60" cy="88" r="4" fill="#FDE047" />
+          <circle cx="60" cy="52" r="32" fill="#FDE2C8" stroke="#133B26" strokeWidth="2.8" />
+          <path d="M29 48C30 26 44 18 60 18C76 18 90 26 91 48C84 37 73 33 60 33C47 33 36 37 29 48Z" fill="#133B26" />
+          <rect x="57.5" y="34" width="5" height="10" rx="2.5" fill="#EAB308" />
+          <circle cx="60" cy="39" r="1.8" fill="#DC2626" />
+          <circle cx="47" cy="53" r="4.5" fill="#133B26" />
+          <circle cx="45.5" cy="51.5" r="1.5" fill="#FFFFFF" />
+          <circle cx="73" cy="53" r="4.5" fill="#133B26" />
+          <circle cx="71.5" cy="51.5" r="1.5" fill="#FFFFFF" />
+          <ellipse cx="39" cy="60" rx="4.5" ry="2.5" fill="#F87171" opacity="0.45" />
+          <ellipse cx="81" cy="60" rx="4.5" ry="2.5" fill="#F87171" opacity="0.45" />
+          <path d="M51 64C54.5 69 65.5 69 69 64" stroke="#133B26" strokeWidth="3" strokeLinecap="round" />
+          <path d="M60 18C60 11 67 8 72 10C70 15 65 18 60 18Z" fill="#2B734D" stroke="#133B26" strokeWidth="1.5" />
+        </svg>
         <span className="debu-pill-badge">{debuOpen ? 'Close ✕' : 'Ask Debu!'}</span>
       </button>
 
